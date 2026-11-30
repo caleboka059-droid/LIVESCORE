@@ -1,0 +1,5 @@
+name: Declencheurs
+on:
+  push:
+    branches:[main]
+    
